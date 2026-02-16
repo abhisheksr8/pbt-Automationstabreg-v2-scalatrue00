@@ -1,0 +1,172 @@
+name: Automationstabreg_scalatrue00_v2_PBT_External
+description: test random description
+version: 0.0.1
+author: abhisheks+e2etests@prophecy.io
+language: scala
+buildSystem: ''
+buildSystemDetails:
+  artefactID: automationstabregscalatrue00v2pbtexternal
+  parentArtefactID: abhishekse2etestsprophecyioteam
+  buildSystem: maven
+  author: null
+  createdAt: '2026-02-16 22:33:34'
+pipelines:
+  pipelines/AutomationstabregPBT_v2_scalatrue00:
+    name: AutomationstabregPBT_v2_scalatrue00
+    description: automation workflow
+    author: abhisheks+e2etests@prophecy.io
+    mode: batch
+    artefactID: ''
+    language: scala
+    createdAt: '2026-02-16 22:36:14'
+    datasets:
+      inputs:
+      - datasets/s3_source_dataset
+      outputs: []
+    subgraphs: []
+    dependencies: {}
+  pipelines/AutomationstabregPBTNo_v2-scalatrue00:
+    name: AutomationstabregPBTNo_v2-scalatrue00
+    description: null
+    author: abhisheks+e2etests@prophecy.io
+    mode: batch
+    artefactID: ''
+    language: scala
+    createdAt: '2026-02-16 22:47:47'
+    datasets:
+      inputs:
+      - datasets/s3_source_dataset
+      outputs: []
+    subgraphs: []
+    dependencies: {}
+datasets:
+  datasets/s3_source_dataset:
+    name: s3_source_dataset
+    description: ''
+    author: abhisheks+e2etests@prophecy.io
+    createdAt: '2026-02-16 22:40:04'
+    mode: batch
+    physicalDatasets:
+      dev:
+        fabricId: 3
+        datasetType: File
+        description: ''
+        author: abhisheks+e2etests@prophecy.io
+        createdAt: '2026-02-16 22:40:04'
+templates: {}
+jobs:
+  jobs/AutomationstabregPBT_v2_scalatrue00:
+    name: AutomationstabregPBT_v2_scalatrue00
+    description: ''
+    fabricUID: 3
+    scheduler:
+      Databricks: {}
+    cloudProvider: null
+    jobSize: small
+    scheduleCron: 0 0 0 1/1 * ? 2090
+    timeout: null
+    alerting:
+      emails: abhisheks+e2etests@prophecy.io
+      onStart: true
+      onSuccess: false
+      onFailure: true
+    pipelines:
+    - pipelines/AutomationstabregPBT_v2_scalatrue00
+    jobClusterMode:
+      clusterMode:
+        Single: {}
+      clusterId: null
+    enabled: true
+    createdAt: '2026-02-16 22:46:10'
+    author: abhisheks+e2etests@prophecy.io
+    models: []
+    sqlProjects: []
+  jobs/AutomationstabregPBTNo_v2_scalatrue00:
+    name: AutomationstabregPBTNo_v2_scalatrue00
+    description: ''
+    fabricUID: 3
+    scheduler:
+      Databricks: {}
+    cloudProvider: null
+    jobSize: small
+    scheduleCron: 0 0 0 1/1 * ? 2090
+    timeout: null
+    alerting:
+      emails: abhisheks+e2etests@prophecy.io
+      onStart: true
+      onSuccess: false
+      onFailure: true
+    pipelines:
+    - pipelines/AutomationstabregPBTNo_v2-scalatrue00
+    jobClusterMode:
+      clusterMode:
+        Multi: {}
+      clusterId: null
+    enabled: true
+    createdAt: '2026-02-16 22:48:32'
+    author: abhisheks+e2etests@prophecy.io
+    models: []
+    sqlProjects: []
+gemContainer:
+  languageVersion: 2.12.15
+  gemLibsVersion: 1.1.26
+  gems: {}
+  dependencies: null
+functions:
+  author: null
+  createdAt: '2026-02-16 22:33:34'
+  udfs: {}
+  udafs: {}
+  expressions: {}
+  airflowFunctions: {}
+  businessRules: {}
+subgraphs: {}
+sqlModels: {}
+sqlSnapshots: {}
+sqlTests: {}
+sqlMacros: {}
+sqlSeeds: {}
+sqlSources: {}
+sqlUnreferencedSources: {}
+sqlPipeline: null
+dependencies:
+- modifiedAt: '2026-02-16T22:34:31.115Z'
+  name: ProphecyLibsScala
+  version: 9.0.1-SNAPSHOT
+  createdAt: '2026-02-16T22:33:34.561939Z'
+  type: plibMaven
+  enabled: true
+  entity: Project
+  description: Default dependency for Prophecy Libs
+  scope: Project
+  exclusions: []
+  editable: true
+projectDependencies:
+  '1':
+    projectUID: 1
+    projectName: ProphecySparkBasicsScala
+    repositoryPath: gitUri=http://gitserver:3000/J2l8xYbB_team_2/J2l8xYbB_project_1.git&subPath=
+    version: 0.2.6.7
+    isDefault: true
+    author: null
+    createdAt: '2026-02-16 22:33:10'
+  '2':
+    projectUID: 2
+    projectName: ProphecyWarehouseScala
+    repositoryPath: gitUri=http://gitserver:3000/J2l8xYbB_team_2/J2l8xYbB_project_2.git&subPath=
+    version: 0.0.6
+    isDefault: true
+    author: null
+    createdAt: '2026-02-16 22:33:10'
+  '15':
+    projectUID: 15
+    projectName: scala_project
+    repositoryPath: gitUri=http://gitserver:3000/2UqZSjZL_team_5/9HoyFqLU_project_15.git&subPath=
+    version: scala_project/v1
+    isDefault: false
+    author: null
+    createdAt: '2026-02-16 22:33:10'
+flags:
+  shouldAddDefaultDependenciesIfAbsent: true
+pipelineConfigurations: {}
+projectConfigurations: {}
